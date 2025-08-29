@@ -4,6 +4,13 @@ const wakeTimesGrid = document.getElementById('wake-times');
 
 document.addEventListener('DOMContentLoaded', function() {
     calculateWakeTimes();
+    
+    // Wake Up başlığına tıklanabilirlik ekle
+    const titleElement = document.querySelector('.title');
+    titleElement.style.cursor = 'pointer';
+    titleElement.addEventListener('click', function() {
+        calculateWakeTimes();
+    });
 });
 
 function calculateWakeTimes() {
